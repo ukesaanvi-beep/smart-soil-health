@@ -155,13 +155,17 @@ if submitted:
         )
 
         hindi_report = (
-            f"Aapki mitti mein soil organic carbon kam hai. "
-            f"Predicted SOC {soc} percent hai. "
-            f"Available water capacity {awc} millimetre per metre hai. "
-            f"Kripya gobar ki khaad, dhaincha green manure "
-            f"aur dry leaves mulching ka upyog karein. "
-            f"Estimated financial benefit {profit} rupaye prati varsh hai."
-        )
+    f"Namaste kisan bhai. Aapki mitti mein organic carbon "
+    f"ki matra thodi kam hai. Aapki mitti ka SOC "
+    f"{soc} percent hai aur paani rokne ki kshamta "
+    f"{awc} hai. Mitti ko behtar banane ke liye "
+    f"har acre mein 5 tonne gobar ki khaad daalein. "
+    f"Buwai se pehle Dhaincha ugaayein aur mitti par "
+    f"sukhe patton ki parat bichhayein. "
+    f"Is project ke hisaab se anumaanit aarthik laabh "
+    f"{profit} rupaye prati saal ho sakta hai. Dhanyavaad."
+        
+     )
 
     else:
 
@@ -171,14 +175,16 @@ if submitted:
             "Your predicted SOC has reached the reference "
             "threshold. Continue suitable soil management."
         )
-
         hindi_report = (
-            f"Aapki mitti ka predicted soil organic carbon "
-            f"{soc} percent hai. "
-            f"Available water capacity {awc} millimetre per metre hai. "
-            f"Aapki mitti ka SOC reference threshold tak pahunch gaya hai. "
-            f"Saal mein ek baar compost daalte rahein."
+    f"Namaste kisan bhai. Aapki mitti ka SOC "
+    f"{soc} percent hai aur paani rokne ki kshamta "
+    f"{awc} hai. Aapki mitti mein organic carbon ka "
+    f"star achha hai. Mitti ki sehat banaye rakhne ke "
+    f"liye saal mein ek baar compost ya gobar ki khaad "
+    f"daalte rahein. Dhanyavaad."
         )
+
+        
 
     # Hindi voice report
     st.divider()
